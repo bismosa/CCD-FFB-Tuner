@@ -24,9 +24,14 @@ ERSTE SCHRITTE
 
 
 EMPFOHLENER EINSTIEG FÜR MEHR RÜCKSTELLUNG
-- Volle Kraft ab Einschlag:  0.03 (Original 0.1, kleiner = stärker)
-- Volle Kraft ab Tempo:      etwa die Hälfte des Originalwerts
-- Force Feedback muss im Spiel eingeschaltet sein. Dort auch die Stärke prüfen.
+Abgestimmt mit einem Logitech G29 bei 100 % Force-Feedback-Stärke im Spiel:
+- Volle Kraft ab Einschlag:     0.04 (Original 0.1, kleiner = stärker)
+- Volle Kraft ab Tempo:         20   (Original 30 oder 60)
+- Winkel- und Tempo-Faktor:     je 0.15 (Original 0.5 / 0.5 oder 0.7 / 0.3),
+                                Reiter "Erweitert", vermutlich die Gesamtkraft
+- Lenkwiderstand, Stärke:       0.05 (höher = schwerer, dämpft das Pendeln)
+- Force Feedback muss im Spiel eingeschaltet sein. Die Stärke dort wirkt auf alle
+  Effekte. Damit lässt sich alles gemeinsam an den eigenen Geschmack anpassen.
 - G HUB: Zentrierfeder ausschalten.
 - Steam: Steam Input für das Spiel deaktivieren.
 
@@ -34,8 +39,9 @@ VORSICHT: Das Lenkrad kann sich plötzlich und kräftig bewegen. Werte in kleine
 Schritten ändern und das Lenkrad festhalten, aber nicht zwischen die Speichen greifen.
 Wenn es pendelt, "Volle Kraft ab Einschlag" oder den Lenkwiderstand erhöhen.
 
-Das Preset "Car01 optimiert" wurde mit einem Logitech G29 abgestimmt. Wie stark es sich
-anfühlt, hängt auch von der Force-Feedback-Stärke im Spiel ab. Dort niedrig anfangen.
+Das Preset "Car01 G29" enthält diese Werte und dazu einen stärkeren Aufprall. Es ist bei
+100 % Stärke im Spiel abgestimmt. Dort niedriger anfangen und schrittweise erhöhen.
+Lässt man das Lenkrad ganz los, kann es etwas über die Mitte hinausschwingen.
 
 
 SICHERUNGEN

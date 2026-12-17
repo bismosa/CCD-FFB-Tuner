@@ -23,9 +23,14 @@ FIRST STEPS
 
 
 RECOMMENDED START FOR STRONGER SELF-CENTERING
-- Full force from angle:  0.03 (original 0.1, smaller = stronger)
-- Full force from speed:  about half of the original value
-- Force feedback must be enabled in the game. Check its strength there, too.
+Tuned on a Logitech G29 with the force feedback strength in the game at 100 %:
+- Full force from angle:         0.04 (original 0.1, smaller = stronger)
+- Full force from speed:         20   (original 30 or 60)
+- Angle factor and speed factor: 0.15 each (original 0.5 / 0.5 or 0.7 / 0.3),
+                                 "Advanced" tab, probably the overall centering force
+- Steering resistance:           0.05 (higher = heavier, reduces oscillation)
+- Force feedback must be enabled in the game. The strength set there scales all
+  effects, so use it to adjust everything to your taste.
 - G HUB: turn the centering spring off.
 - Steam: disable Steam Input for the game.
 
@@ -33,8 +38,9 @@ CAUTION: The wheel can move suddenly and with force. Change values in small step
 and keep your hands on the wheel, but not between the spokes. If it starts to
 oscillate, increase "Full force from angle" or the steering resistance.
 
-The preset "Car01 optimiert" was tuned on a Logitech G29. How strong it feels also
-depends on the force feedback strength set in the game, so start low there.
+The preset "Car01 G29" contains these values plus a stronger crash effect. It was tuned
+at 100 % strength in the game. Start lower there and increase it step by step.
+The wheel may swing slightly past the center if you let go of it completely.
 
 
 BACKUPS

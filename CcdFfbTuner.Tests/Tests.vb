@@ -149,16 +149,15 @@ Public Module Tests
         Check(values.Count = 1 AndAlso ignored.Count = 2, "Ungültige Preset-Werte verworfen")
     End Sub
 
-    ''' <summary>Das mitgelieferte Preset ergibt auf der Originaldatei dieselben Werte wie die optimierte Datei.</summary>
+    ''' <summary>Das mitgelieferte Preset ist vollständig, gültig und kommt genau so in der Datei an.</summary>
     Private Sub TestOptimizedPreset(root As String, folder As String)
         Dim ignored As New List(Of String)
-        Dim values = Preset.Load(Path.Combine(root, "CcdFfbTuner", "Presets", "Car01 optimiert.json"), ignored)
+        Dim values = Preset.Load(Path.Combine(root, "CcdFfbTuner", "Presets", "Car01 G29.json"), ignored)
         Check(ignored.Count = 0 AndAlso values.Count = FfbParams.All.Count, "Preset vollständig")
         Dim car = CarFile.LoadAll(folder)(0)
         car.Apply(values)
-        Dim target = New CarFile(Path.Combine(root, "CarPropertyOptimierter.ini"))
         For Each p In FfbParams.All
-            Check(FfbParam.SameValue(car.GetValue(p), target.GetValue(p)), "Optimiert: " & p.Key)
+            Check(FfbParam.SameValue(car.GetValue(p), values(p)), "Preset: " & p.Key)
         Next
     End Sub
 

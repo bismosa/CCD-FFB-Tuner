@@ -24,7 +24,8 @@ It was made because the Logitech G29 hardly returns to center while driving.
 2. Select a car, move the sliders and click **Apply**.
 3. Restart the drive in the game. The values are only read when a drive is loaded.
 
-Good starting point for stronger self-centering: **Full force from angle = 0.03** (original 0.1, smaller is stronger).
+Good starting point: load the included preset **Car01 G29**. It was tuned on a Logitech G29 at 100 % force feedback
+strength in the game. Use the strength in the game to adjust everything to your taste.
 More hints are in [README.txt](CcdFfbTuner/README.txt).
 
 > **Caution:** The wheel can move suddenly and with force. Change values in small steps and start with a low
@@ -36,8 +37,13 @@ All values are in `City Car Driving\data\gamedata\cars\<car>\CarProperty.ini`, i
 Make a backup, then change for example:
 
 ```ini
-ff_SideForce_SteeringFactorLimit = 0.03
+ff_SideForce_AngleFactor = 0.15
+ff_SideForce_SpeedFactor = 0.15
+ff_SideForce_MaxSpeed = 20
+ff_SideForce_SteeringFactorLimit = 0.04
 ```
+
+A smaller `SteeringFactorLimit` makes the self-centering stronger. These values were tuned at 100 % strength in the game.
 
 ## Building
 
@@ -68,7 +74,8 @@ Anlass war das Logitech G29, das während der Fahrt kaum zur Mitte zurückstellt
 2. Auto wählen, Regler bewegen und **Anwenden** klicken.
 3. Im Spiel die Fahrt neu starten.
 
-Guter Einstieg für mehr Rückstellung: **Volle Kraft ab Einschlag = 0.03** (Original 0.1, kleiner ist stärker).
+Guter Einstieg: das mitgelieferte Preset **Car01 G29** laden. Es ist mit einem Logitech G29 bei 100 %
+Force-Feedback-Stärke im Spiel abgestimmt. Über die Stärke im Spiel lässt sich alles gemeinsam anpassen.
 Vor jeder Änderung wird automatisch gesichert. Die ausführliche Anleitung steht in
 [LIESMICH.txt](CcdFfbTuner/LIESMICH.txt).
 
