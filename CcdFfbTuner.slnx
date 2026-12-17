@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="CcdFfbTuner.Tests/CcdFfbTuner.Tests.vbproj" />
+  <Project Path="CcdFfbTuner/CcdFfbTuner.vbproj" />
+</Solution>

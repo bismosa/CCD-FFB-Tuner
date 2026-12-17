@@ -1,0 +1,22 @@
+# Build
+bin/
+obj/
+.vs/
+*.user
+/Release/
+
+# Dateien des Spiels: urheberrechtlich geschützt, nicht veröffentlichen
+/data-gamedata-cars/
+/Originale/
+CarProperty*.ini
+*.ffb-original
+*.ffb-vorher
+
+# Profildaten der Spieler
+*.db3
+*.db3-*
+*.db3.*
+
+# Interne Arbeitsnotizen
+/CCD-FFB-Tuner-Uebergabe.md
+/.claude/

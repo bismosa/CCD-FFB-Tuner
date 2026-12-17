@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net48</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <RootNamespace>CcdFfbTuner.Tests</RootNamespace>
+    <StartupObject>CcdFfbTuner.Tests.Tests</StartupObject>
+    <OptionStrict>On</OptionStrict>
+    <IsPackable>false</IsPackable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\CcdFfbTuner\CcdFfbTuner.vbproj" />
+  </ItemGroup>
+
+</Project>
