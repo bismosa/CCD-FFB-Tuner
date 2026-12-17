@@ -42,6 +42,8 @@ More hints are in [README.txt](CcdFfbTuner/README.txt).
 
 ## Without the tool
 
+**[Description of all force feedback parameters](docs/force-feedback-parameters.md)**: what they do, original values and test results.
+
 All values are in `City Car Driving\data\gamedata\cars\<car>\CarProperty.ini`, in the `[Force Feedback.*]` sections.
 Make a backup, then change for example:
 
@@ -104,5 +106,8 @@ Vor jeder Änderung wird automatisch gesichert. Die ausführliche Anleitung steh
 
 > **Vorsicht:** Das Lenkrad kann sich plötzlich und kräftig bewegen. Werte in kleinen Schritten ändern und im Spiel
 > mit niedriger Force-Feedback-Stärke anfangen.
+
+Was die einzelnen Werte bewirken, steht in der
+[Beschreibung aller Parameter](docs/force-feedback-parameters.md) (Englisch).
 
 Inoffizielles Werkzeug, Benutzung auf eigene Gefahr. Lizenz: [MIT](LICENSE).
