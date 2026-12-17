@@ -24,14 +24,21 @@ ERSTE SCHRITTE
 
 
 EMPFOHLENER EINSTIEG FÜR MEHR RÜCKSTELLUNG
-Abgestimmt mit einem Logitech G29 bei 100 % Force-Feedback-Stärke im Spiel:
-- Volle Kraft ab Einschlag:     0.04 (Original 0.1, kleiner = stärker)
-- Volle Kraft ab Tempo:         20   (Original 30 oder 60)
-- Winkel- und Tempo-Faktor:     je 0.15 (Original 0.5 / 0.5 oder 0.7 / 0.3),
-                                Reiter "Erweitert", vermutlich die Gesamtkraft
-- Lenkwiderstand, Stärke:       0.05 (höher = schwerer, dämpft das Pendeln)
-- Force Feedback muss im Spiel eingeschaltet sein. Die Stärke dort wirkt auf alle
-  Effekte. Damit lässt sich alles gemeinsam an den eigenen Geschmack anpassen.
+Für Car01 gibt es zwei Presets, erstellt mit einem Logitech G29. Sie gehören jeweils zu
+einer bestimmten Force-Feedback-Stärke im Spiel, denn diese wirkt auf alle Effekte:
+
+  Car01 G29 - game strength 25     Regler im Spiel ganz links (Favorit des Autors)
+  Car01 G29 - game strength 100    Regler im Spiel ganz rechts
+
+Das erste nicht bei 100 % benutzen: Das Lenkrad wackelt dann heftig.
+
+                                     Original      25     100
+  Volle Kraft ab Einschlag           0.1           0.01   0.04   kleiner = stärker
+  Volle Kraft ab Tempo               30 oder 60    3      6
+  Winkel-Faktor / Tempo-Faktor       0.5 / 0.5     0.5    0.1    vermutlich die Gesamtkraft
+  Lenkwiderstand, Stärke             0.2 oder 0.3  0.03   0.03   im Stand nur an/aus
+
+- Force Feedback muss im Spiel eingeschaltet sein.
 - G HUB: Zentrierfeder ausschalten.
 - Steam: Steam Input für das Spiel deaktivieren.
 
@@ -39,9 +46,18 @@ VORSICHT: Das Lenkrad kann sich plötzlich und kräftig bewegen. Werte in kleine
 Schritten ändern und das Lenkrad festhalten, aber nicht zwischen die Speichen greifen.
 Wenn es pendelt, "Volle Kraft ab Einschlag" oder den Lenkwiderstand erhöhen.
 
-Das Preset "Car01 G29" enthält diese Werte und dazu einen stärkeren Aufprall. Es ist bei
-100 % Stärke im Spiel abgestimmt. Dort niedriger anfangen und schrittweise erhöhen.
 Lässt man das Lenkrad ganz los, kann es etwas über die Mitte hinausschwingen.
+
+
+BESSERE EINSTELLUNGEN GESUCHT
+Die Werte im Spiel sind nicht dokumentiert, die Presets sind nur ein Ausgangspunkt.
+Wer bessere findet, teilt sie bitte: "Text zum Posten..." erzeugt einen fertigen Text
+mit allen Änderungen. Bitte das Lenkrad dazuschreiben. Pro Testfahrt nur einen Wert
+ändern. Offene Fragen:
+- Werte für andere Lenkräder und andere Autos
+- Wie wird das Lenken im Stand leichter, ohne den Lenkwiderstand abzuschalten?
+- Nach einem Unfall dreht das Lenkrad manchmal langsam bis zum anderen Anschlag weiter
+- Sinnvolle Frequenzen für Untergrund und Langsamfahrt
 
 
 SICHERUNGEN

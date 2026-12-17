@@ -23,14 +23,21 @@ FIRST STEPS
 
 
 RECOMMENDED START FOR STRONGER SELF-CENTERING
-Tuned on a Logitech G29 with the force feedback strength in the game at 100 %:
-- Full force from angle:         0.04 (original 0.1, smaller = stronger)
-- Full force from speed:         20   (original 30 or 60)
-- Angle factor and speed factor: 0.15 each (original 0.5 / 0.5 or 0.7 / 0.3),
-                                 "Advanced" tab, probably the overall centering force
-- Steering resistance:           0.05 (higher = heavier, reduces oscillation)
-- Force feedback must be enabled in the game. The strength set there scales all
-  effects, so use it to adjust everything to your taste.
+There are two presets for Car01, made on a Logitech G29. They belong to a certain force
+feedback strength in the game, because that setting scales all effects:
+
+  Car01 G29 - game strength 25     slider in the game at the far left (the author's favorite)
+  Car01 G29 - game strength 100    slider in the game at the far right
+
+Do not use the first one at 100 %: the wheel then shakes violently.
+
+                                     original      25     100
+  Full force from angle              0.1           0.01   0.04   smaller = stronger
+  Full force from speed              30 or 60      3      6
+  Angle factor / speed factor        0.5 / 0.5     0.5    0.1    probably the overall force
+  Steering resistance                0.2 or 0.3    0.03   0.03   at standstill only on/off
+
+- Force feedback must be enabled in the game.
 - G HUB: turn the centering spring off.
 - Steam: disable Steam Input for the game.
 
@@ -38,9 +45,18 @@ CAUTION: The wheel can move suddenly and with force. Change values in small step
 and keep your hands on the wheel, but not between the spokes. If it starts to
 oscillate, increase "Full force from angle" or the steering resistance.
 
-The preset "Car01 G29" contains these values plus a stronger crash effect. It was tuned
-at 100 % strength in the game. Start lower there and increase it step by step.
 The wheel may swing slightly past the center if you let go of it completely.
+
+
+HELP FIND BETTER SETTINGS
+The values in the game are not documented, and these presets are only a starting point.
+If you find better ones, please share them: "Text for posting..." creates a ready-made
+text with all changes. Please add your wheel. Change only one value per test drive.
+Open questions:
+- Values for other wheels and other cars
+- How to make steering lighter at standstill without turning the resistance off
+- After a crash the wheel sometimes keeps turning slowly to the opposite stop
+- Useful frequencies for the ground and low speed effects
 
 
 BACKUPS

@@ -1,12 +1,12 @@
 {
   "ff_SideForce_SteeringFactorLimit": "0.04",
-  "ff_SideForce_MaxSpeed": "20",
+  "ff_SideForce_MaxSpeed": "6",
   "ff_SideForce_SteeringFactorDeadZone": "0",
   "ff_SideForce_Transformation.DeadZone": "0.01",
   "ff_SideForce_Transformation.Curvature": "1",
   "ff_SteeringResistance_enabled": "true",
-  "ff_SteeringResistanceAdd": "0.05",
-  "ff_SteeringResistancePoint.Resistance": "0.05",
+  "ff_SteeringResistanceAdd": "0.03",
+  "ff_SteeringResistancePoint.Resistance": "0.03",
   "ff_SteeringResistancePoint.Speed": "5",
   "ff_SteeringResistanceMax": "10000",
   "ff_Crash_enabled": "true",
@@ -42,7 +42,7 @@
   "ff_LowSpeedTrembling_EndOfLowSpeed": "50",
   "ff_LowSpeedTrembling_StartDelay": "5500000",
   "ff_SideForce_enabled": "true",
-  "ff_SideForce_AngleFactor": "0.15",
-  "ff_SideForce_SpeedFactor": "0.15",
+  "ff_SideForce_AngleFactor": "0.1",
+  "ff_SideForce_SpeedFactor": "0.1",
   "ff_SideForce_GasFactor": "0.2"
 }

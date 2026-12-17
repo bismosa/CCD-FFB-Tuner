@@ -1,4 +1,4 @@
-Imports System.Collections.Generic
+﻿Imports System.Collections.Generic
 Imports System.Globalization
 Imports System.IO
 Imports System.Runtime.CompilerServices
@@ -179,7 +179,10 @@ Public Module Lang
         d("Ungeprüft: Schwelle, unter der die Seitenkraft nicht ausgegeben wird.") = "Untested: threshold below which no side force is sent."
         d("Ungeprüft: Krümmung der Kraftkurve. 1 = Original.") = "Untested: curvature of the force curve. 1 = original."
         d("An: Lenken im Stand deutlich schwerer, dämpft das Pendeln.") = "On: steering is much heavier at standstill, dampens oscillation."
-        d("Stärke des Lenkwiderstands. Der Wert am Stützpunkt zieht im Verhältnis mit.") = "Strength of the steering resistance. The value at the curve point follows proportionally."
+        d("Stärke des Lenkwiderstands. Der Wert am Stützpunkt zieht im Verhältnis mit." & vbCrLf &
+          "Im Stand macht die Höhe im Test keinen Unterschied, erst 0 schaltet ihn ab.") =
+            "Strength of the steering resistance. The value at the curve point follows proportionally." & vbCrLf &
+            "At standstill the amount made no difference in tests, only 0 turns it off."
         d("Lenkwiderstand beim Tempo des Stützpunkts.") = "Steering resistance at the speed of the curve point."
         d("Tempo, für das der Widerstand am Stützpunkt gilt.") = "Speed to which the resistance of the curve point applies."
         d("Obergrenze des Lenkwiderstands.") = "Upper limit of the steering resistance."

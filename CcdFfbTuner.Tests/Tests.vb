@@ -27,7 +27,9 @@ Public Module Tests
             TestBackups(CopyCars(root, Path.Combine(work, "b")))
             TestSpecialCases(Path.Combine(work, "c"))
             TestTranslations(Path.Combine(root, "CcdFfbTuner"))
-            TestOptimizedPreset(root, CopyCars(root, Path.Combine(work, "d")))
+            For Each presetFile In Directory.GetFiles(Path.Combine(root, "CcdFfbTuner", "Presets"), "*.json")
+                TestShippedPreset(presetFile, CopyCars(root, Path.Combine(work, Path.GetFileNameWithoutExtension(presetFile))))
+            Next
             TestForm(CopyCars(root, Path.Combine(work, "e")), work, If(args.Length > 1, args(1), Nothing),
                      Path.Combine(root, ProfileDb.FileName))
         Finally
@@ -150,9 +152,9 @@ Public Module Tests
     End Sub
 
     ''' <summary>Das mitgelieferte Preset ist vollständig, gültig und kommt genau so in der Datei an.</summary>
-    Private Sub TestOptimizedPreset(root As String, folder As String)
+    Private Sub TestShippedPreset(presetFile As String, folder As String)
         Dim ignored As New List(Of String)
-        Dim values = Preset.Load(Path.Combine(root, "CcdFfbTuner", "Presets", "Car01 G29.json"), ignored)
+        Dim values = Preset.Load(presetFile, ignored)
         Check(ignored.Count = 0 AndAlso values.Count = FfbParams.All.Count, "Preset vollständig")
         Dim car = CarFile.LoadAll(folder)(0)
         car.Apply(values)

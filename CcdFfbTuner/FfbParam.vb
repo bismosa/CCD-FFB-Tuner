@@ -163,7 +163,8 @@ Public Module FfbParams
         l.Add(Sw("ff_SteeringResistance_enabled", "An: Lenken im Stand deutlich schwerer, dämpft das Pendeln."))
         l.Add(Num("ff_SteeringResistanceAdd", 0, 1, 3, "", curve:=2,
             links:={"ff_SteeringResistancePoint.Resistance"},
-            help:="Stärke des Lenkwiderstands. Der Wert am Stützpunkt zieht im Verhältnis mit."))
+            help:="Stärke des Lenkwiderstands. Der Wert am Stützpunkt zieht im Verhältnis mit." & vbCrLf &
+                  "Im Stand macht die Höhe im Test keinen Unterschied, erst 0 schaltet ihn ab."))
         l.Add(Num("ff_SteeringResistancePoint.Resistance", 0, 1, 3, "", curve:=2,
             help:="Lenkwiderstand beim Tempo des Stützpunkts."))
         l.Add(Num("ff_SteeringResistancePoint.Speed", 0, 100, 1, "",
